@@ -15,3 +15,16 @@ sudo apt install -y zenity whiptail cron
 git clone [https://github.com/](https://github.com/)aysenurbuyukoflaz/pardus-log-analyzer.git
 cd pardus-log-analyzer
 chmod +x main.sh lib/*.sh ui/*.sh
+## Ekran Görüntüleri
+
+### Komut Satırı (CLI) Analiz Çıktısı
+![CLI Analiz](docs/screenshots/01_cli_analiz.png)
+
+### Terminal Kullanıcı Arayüzü (TUI - Whiptail)
+![TUI Menü](docs/screenshots/02_tui_menu.png)
+
+### Grafik Kullanıcı Arayüzü (GUI - Zenity)
+![GUI Arayüz](docs/screenshots/03_gui_arayuz.png)
+
+### Üretilen Özet Rapor ve Cron Zamanlayıcı
+![Rapor ve Cron](docs/screenshots/04_rapor_ve_cron.png)
