@@ -1,4 +1,4 @@
-````markdown
+markdown
 
 # Pardus Log Analyzer (Sistem Günlük Analiz ve Raporlama Aracı)
 PARDUS işletim sistemi üzerinde çalışan sistem günlüklerini (`/var/log/auth.log`, `syslog` vb.) analiz eden, başarısız giriş denemelerini ve sık tekrarlanan hataları tespit ederek raporlayan modüler Bash sistem yönetim aracıdır.
@@ -31,5 +31,3 @@ chmod +x main.sh lib/*.sh ui/*.sh
 
 ### Üretilen Özet Rapor ve Cron Zamanlayıcı
 ![Rapor ve Cron](docs/screenshots/04_rapor_ve_cron.png)
-
-````
