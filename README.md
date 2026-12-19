@@ -3,7 +3,7 @@
 PARDUS işletim sistemi üzerinde çalışan sistem günlüklerini (`/var/log/auth.log`, `syslog` vb.) analiz eden, başarısız giriş denemelerini ve sık tekrarlanan hataları tespit ederek raporlayan modüler Bash sistem yönetim aracıdır.
 
 ## Tanıtım Videosu
-* **YouTube Bağlantısı:** [Tanıtım Videosunu İzle](https://youtube.com/...) *(Video yüklendikten sonra link güncellenecektir)*
+* **YouTube Bağlantısı:** [Tanıtım Videosunu İzle]([https://youtube.com/...](https://youtu.be/rWxdsIm6ew0?si=1Qs1Kmd0P3Vy9HVb))
 
 ## Kurulum ve Bağımlılıklar
 
